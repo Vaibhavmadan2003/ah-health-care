@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AH Health Care - Sleep Diagnostics & Sleep Study Services in Srinagar, J&K",
-  description: "AH Health Care is a leading sleep clinic in Srinagar, Kashmir offering comprehensive sleep diagnostics, CPAP/BiPAP services, home-based sleep studies, and 24-hour Holter monitoring with expert care and modern equipment.",
+  title: "AH Health Care | Diagnostics & Sleep Study Services | Srinagar, J&K",
+  description: "AH Health Care located at Kak Sarai, Shahi Hamdan Complex, opposite Medicare Hospital, Srinagar, J&K 190010. Leading sleep clinic offering comprehensive sleep diagnostics, CPAP/BiPAP services, home-based sleep studies, and 24-hour Holter monitoring with expert care and modern equipment.",
 };
 
 export default function RootLayout({

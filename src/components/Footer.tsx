@@ -9,23 +9,24 @@ const Footer = () => {
           {/* Company Info */}
           <div className="lg:col-span-2">
             <div className="flex items-center space-x-3 mb-6">
-              <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full flex items-center justify-center">
+              <div className="w-12 h-12 bg-gradient-to-r from-teal-600 to-cyan-600 rounded-full flex items-center justify-center">
                 <span className="text-white font-bold text-xl">🏥</span>
               </div>
               <div>
-                <h1 className="text-2xl font-black text-blue-600 tracking-wider font-serif">AH HEALTH CARE</h1>
-                <p className="text-sm text-gray-400 font-medium">Sleep Diagnostics</p>
+                <h1 className="text-2xl font-black text-teal-600 tracking-wider font-serif">AH Health Care</h1>
+                <p className="text-sm text-gray-400 font-medium">Diagnostics & Sleep Study Services</p>
               </div>
             </div>
             <p className="text-gray-300 mb-6 leading-relaxed">
-              AH Health Care is a leading sleep clinic in Srinagar, Kashmir offering comprehensive 
+              AH Health Care is a leading sleep clinic located at Kak Sarai, Shahi Hamdan Complex, 
+              opposite Medicare Hospital, Srinagar, Jammu and Kashmir 190010. We offer comprehensive 
               sleep diagnostics, CPAP/BiPAP services, home-based sleep studies, and 24-hour Holter 
               monitoring with expert care and modern equipment for better sleep health.
             </p>
             <div className="flex space-x-4">
               <a
                 href="tel:09103012340"
-                className="bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors"
+                className="bg-teal-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-teal-700 transition-colors"
               >
                 📞 Call Now
               </a>
@@ -43,22 +44,22 @@ const Footer = () => {
             <h3 className="text-xl font-bold mb-6">Quick Links</h3>
             <ul className="space-y-3">
               <li>
-                <a href="#about" className="text-gray-300 hover:text-blue-600 transition-colors">
+                <a href="#about" className="text-gray-300 hover:text-teal-600 transition-colors">
                   About Us
                 </a>
               </li>
               <li>
-                <a href="#services" className="text-gray-300 hover:text-blue-600 transition-colors">
+                <a href="#services" className="text-gray-300 hover:text-teal-600 transition-colors">
                   Our Services
                 </a>
               </li>
               <li>
-                <a href="#why-choose-us" className="text-gray-300 hover:text-blue-600 transition-colors">
+                <a href="#why-choose-us" className="text-gray-300 hover:text-teal-600 transition-colors">
                   Why Choose Us
                 </a>
               </li>
               <li>
-                <a href="#contact" className="text-gray-300 hover:text-blue-600 transition-colors">
+                <a href="#contact" className="text-gray-300 hover:text-teal-600 transition-colors">
                   Contact Us
                 </a>
               </li>
@@ -95,7 +96,7 @@ const Footer = () => {
         <div className="border-t border-gray-800 mt-12 pt-8">
           <div className="grid md:grid-cols-3 gap-6">
             <div className="flex items-center space-x-3">
-              <div className="w-10 h-10 bg-blue-600 rounded-full flex items-center justify-center">
+              <div className="w-10 h-10 bg-teal-600 rounded-full flex items-center justify-center">
                 <span className="text-white text-sm">📞</span>
               </div>
               <div>
@@ -112,13 +113,15 @@ const Footer = () => {
                 <div className="text-gray-400">abrarhamid791@gmail.com</div>
               </div>
             </div>
-            <div className="flex items-center space-x-3">
+            <div className="flex items-start space-x-3">
               <div className="w-10 h-10 bg-orange-600 rounded-full flex items-center justify-center">
                 <span className="text-white text-sm">📍</span>
               </div>
               <div>
-                <div className="font-semibold">Location</div>
-                <div className="text-gray-400">Srinagar, J&K</div>
+                <div className="font-semibold">Address</div>
+                <div className="text-gray-400 text-sm">Kak Sarai, Shahi Hamdan Complex,</div>
+                <div className="text-gray-400 text-sm">opp. Medicare Hospital,</div>
+                <div className="text-gray-400 text-sm">Srinagar, J&K 190010</div>
               </div>
             </div>
           </div>
@@ -130,7 +133,7 @@ const Footer = () => {
         <div className="container mx-auto px-4 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-gray-400 text-sm mb-4 md:mb-0">
-              © 2024 AH Health Care. All rights reserved.
+              © 2024 AH Health Care | Diagnostics & Sleep Study Services. All rights reserved.
             </div>
             <div className="flex items-center space-x-6 text-sm text-gray-400">
               <span>🏥 Expert Care</span>

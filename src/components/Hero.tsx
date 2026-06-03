@@ -27,8 +27,11 @@ const Hero = () => {
                 🏥 SLEEP DIAGNOSTICS & HEALTHCARE
               </span>
               <h1 className="text-5xl md:text-6xl font-bold text-gray-800 leading-tight mb-6">
-                <span className="text-teal-600">AH</span> Health Care
+                <span className="text-teal-600">AH Health Care</span>
               </h1>
+              <h2 className="text-xl md:text-2xl font-semibold text-teal-700 mb-6">
+                Diagnostics & Sleep Study Services
+              </h2>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
                 Leading sleep clinic located at Kak Sarai, Shahi Hamdan Complex, opposite Medicare Hospital, Srinagar, J&K 190010. 
                 We offer comprehensive sleep diagnostics, CPAP/BiPAP services, home-based sleep studies, and 24-hour Holter monitoring 

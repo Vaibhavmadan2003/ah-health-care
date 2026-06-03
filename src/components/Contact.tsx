@@ -192,8 +192,8 @@ Message: ${formData.message}`;
                   </div>
                   <div>
                     <h4 className="font-bold text-gray-800">Email Address</h4>
-                    <p className="text-gray-600">info@ahhealthcare.com</p>
-                    <a href="mailto:info@ahhealthcare.com" className="text-purple-600 hover:underline">Send Email</a>
+                    <p className="text-gray-600">abrarhamid791@gmail.com</p>
+                    <a href="mailto:abrarhamid791@gmail.com" className="text-purple-600 hover:underline">Send Email</a>
                   </div>
                 </div>
               </div>

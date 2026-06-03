@@ -23,7 +23,7 @@ const Header = () => {
         <div className="container mx-auto px-4 flex justify-between items-center">
           <div className="flex items-center space-x-4">
             <span>📞 091030 12340</span>
-            <span className="hidden md:block">📧 info@ahhealthcare.com</span>
+            <span className="hidden md:block">📧 abrarhamid791@gmail.com</span>
           </div>
           <div className="flex items-center space-x-4">
             <span className="hidden md:block">📍 Kak Sarai, Shahi Hamdan Complex, opp. Medicare Hospital, Srinagar, J&K 190010</span>
@@ -46,8 +46,8 @@ const Header = () => {
                 <span className="text-white font-bold text-xl">🏥</span>
               </div>
               <div>
-                <h1 className="text-2xl font-black text-teal-600 tracking-wider font-serif">AH</h1>
-                <p className="text-sm text-gray-600 font-medium">Health Care</p>
+                <h1 className="text-xl font-black text-teal-600 tracking-wider font-serif">AH Health Care</h1>
+                <p className="text-xs text-gray-600 font-medium">Diagnostics & Sleep study services</p>
               </div>
             </Link>
 
