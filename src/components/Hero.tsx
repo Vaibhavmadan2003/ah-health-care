@@ -30,8 +30,8 @@ const Hero = () => {
                 <span className="text-teal-600">AH</span> Health Care
               </h1>
               <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-                Leading sleep clinic in Srinagar, Kashmir offering comprehensive sleep diagnostics, 
-                CPAP/BiPAP services, home-based sleep studies, and 24-hour Holter monitoring 
+                Leading sleep clinic located at Kak Sarai, Shahi Hamdan Complex, opposite Medicare Hospital, Srinagar, J&K 190010. 
+                We offer comprehensive sleep diagnostics, CPAP/BiPAP services, home-based sleep studies, and 24-hour Holter monitoring 
                 with expert care and modern equipment.
               </p>
             </div>

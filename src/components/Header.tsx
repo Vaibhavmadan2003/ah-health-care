@@ -23,10 +23,10 @@ const Header = () => {
         <div className="container mx-auto px-4 flex justify-between items-center">
           <div className="flex items-center space-x-4">
             <span>📞 091030 12340</span>
-            <span className="hidden md:block">📧 abrarhamid791@gmail.com</span>
+            <span className="hidden md:block">📧 info@ahhealthcare.com</span>
           </div>
           <div className="flex items-center space-x-4">
-            <span className="hidden md:block">📍 Srinagar, J&K</span>
+            <span className="hidden md:block">📍 Kak Sarai, Shahi Hamdan Complex, opp. Medicare Hospital, Srinagar, J&K 190010</span>
             <button className="bg-white text-teal-600 px-3 py-1 rounded text-xs font-semibold hover:bg-gray-100 transition-colors">
               BOOK APPOINTMENT
             </button>

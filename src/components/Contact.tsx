@@ -56,11 +56,11 @@ Message: ${formData.message}`;
       <div className="container mx-auto px-4">
         {/* Header */}
         <div className="text-center mb-16">
-          <span className="inline-block bg-blue-100 text-blue-600 px-4 py-2 rounded-full text-sm font-semibold mb-4">
+          <span className="inline-block bg-teal-100 text-teal-600 px-4 py-2 rounded-full text-sm font-semibold mb-4">
             CONTACT US
           </span>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
-            Get in <span className="text-blue-600">Touch</span>
+            Get in <span className="text-teal-600">Touch</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
             Ready for better sleep health? Contact us today for expert consultation 
@@ -147,7 +147,7 @@ Message: ${formData.message}`;
 
                 <button
                   type="submit"
-                  className="w-full bg-blue-600 text-white py-4 rounded-lg font-bold text-lg hover:bg-blue-700 transition-colors"
+                  className="w-full bg-teal-600 text-white py-4 rounded-lg font-bold text-lg hover:bg-teal-700 transition-colors"
                 >
                   Send Message via WhatsApp 💬
                 </button>
@@ -161,13 +161,13 @@ Message: ${formData.message}`;
               {/* Contact Cards */}
               <div className="bg-white rounded-2xl p-6 shadow-lg">
                 <div className="flex items-center space-x-4">
-                  <div className="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center">
-                    <span className="text-blue-600 text-xl">📞</span>
+                  <div className="w-12 h-12 bg-teal-100 rounded-full flex items-center justify-center">
+                    <span className="text-teal-600 text-xl">📞</span>
                   </div>
                   <div>
                     <h4 className="font-bold text-gray-800">Phone Number</h4>
                     <p className="text-gray-600">091030 12340</p>
-                    <a href="tel:09103012340" className="text-blue-600 hover:underline">Call Now</a>
+                    <a href="tel:09103012340" className="text-teal-600 hover:underline">Call Now</a>
                   </div>
                 </div>
               </div>
@@ -192,28 +192,28 @@ Message: ${formData.message}`;
                   </div>
                   <div>
                     <h4 className="font-bold text-gray-800">Email Address</h4>
-                    <p className="text-gray-600">abrarhamid791@gmail.com</p>
-                    <a href="mailto:abrarhamid791@gmail.com" className="text-purple-600 hover:underline">Send Email</a>
+                    <p className="text-gray-600">info@ahhealthcare.com</p>
+                    <a href="mailto:info@ahhealthcare.com" className="text-purple-600 hover:underline">Send Email</a>
                   </div>
                 </div>
               </div>
 
               <div className="bg-white rounded-2xl p-6 shadow-lg">
-                <div className="flex items-center space-x-4">
+                <div className="flex items-start space-x-4">
                   <div className="w-12 h-12 bg-orange-100 rounded-full flex items-center justify-center">
                     <span className="text-orange-600 text-xl">📍</span>
                   </div>
                   <div>
                     <h4 className="font-bold text-gray-800">Address</h4>
-                    <p className="text-gray-600">Kak Sarai</p>
-                    <p className="text-gray-600">Shahi Hamdan Complex</p>
-                    <p className="text-gray-600">Srinagar, J&K</p>
+                    <p className="text-gray-600">Kak Sarai, Shahi Hamdan Complex,</p>
+                    <p className="text-gray-600">opp. Medicare Hospital,</p>
+                    <p className="text-gray-600">Srinagar, Jammu and Kashmir 190010</p>
                   </div>
                 </div>
               </div>
 
               {/* Service Areas */}
-              <div className="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl p-6 text-white">
+              <div className="bg-gradient-to-r from-teal-600 to-cyan-600 rounded-2xl p-6 text-white">
                 <h4 className="font-bold text-xl mb-4">Our Rating & Services</h4>
                 <div className="space-y-2">
                   <div className="flex justify-between">
