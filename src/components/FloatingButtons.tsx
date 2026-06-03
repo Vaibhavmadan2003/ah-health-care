@@ -30,7 +30,7 @@ const FloatingButtons = () => {
       {/* WhatsApp Button */}
       <div className="fixed bottom-6 right-6 z-50">
         <a
-          href="https://wa.me/919607704225"
+          href="https://wa.me/919103012340"
           target="_blank"
           rel="noopener noreferrer"
           className="group relative"
@@ -52,7 +52,7 @@ const FloatingButtons = () => {
       {/* Call Button */}
       <div className="fixed bottom-24 right-6 z-50">
         <a
-          href="tel:+919607704225"
+          href="tel:09103012340"
           className="group relative"
         >
           <div className="bg-blue-600 hover:bg-blue-700 text-white p-4 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-110">
@@ -63,7 +63,7 @@ const FloatingButtons = () => {
           
           {/* Tooltip */}
           <div className="absolute right-full mr-3 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white px-3 py-2 rounded-lg text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-            Call Now: +91 96077 04225
+            Call: 091030 12340
             <div className="absolute left-full top-1/2 transform -translate-y-1/2 border-4 border-transparent border-l-gray-800"></div>
           </div>
         </a>
@@ -89,17 +89,17 @@ const FloatingButtons = () => {
         </div>
       )}
 
-      {/* Get Quote Button */}
+      {/* Book Appointment Button */}
       <div className="fixed bottom-6 left-6 z-50 hidden md:block">
         <a
           href="#contact"
           className="group relative bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-6 py-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105 font-semibold"
         >
-          📋 Get Quote
+          📅 Book Appointment
           
           {/* Tooltip */}
           <div className="absolute left-full ml-3 top-1/2 transform -translate-y-1/2 bg-gray-800 text-white px-3 py-2 rounded-lg text-sm whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-            Get Free Quote
+            Book Healthcare Appointment
             <div className="absolute right-full top-1/2 transform -translate-y-1/2 border-4 border-transparent border-r-gray-800"></div>
           </div>
         </a>

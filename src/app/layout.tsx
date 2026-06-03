@@ -13,8 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Ayush Packers and Movers - Professional Moving Services in Kasarsai, Maharashtra",
-  description: "Ayush Packers and Movers provides professional packing, moving, and relocation services in Pune and across India. We specialize in household shifting, office relocation, loading and unloading, local shifting, and safe transportation services at affordable prices.",
+  title: "AH Health Care - Sleep Diagnostics & Sleep Study Services in Srinagar, J&K",
+  description: "AH Health Care is a leading sleep clinic in Srinagar, Kashmir offering comprehensive sleep diagnostics, CPAP/BiPAP services, home-based sleep studies, and 24-hour Holter monitoring with expert care and modern equipment.",
 };
 
 export default function RootLayout({

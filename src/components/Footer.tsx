@@ -10,27 +10,27 @@ const Footer = () => {
           <div className="lg:col-span-2">
             <div className="flex items-center space-x-3 mb-6">
               <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full flex items-center justify-center">
-                <span className="text-white font-bold text-xl">📦</span>
+                <span className="text-white font-bold text-xl">🏥</span>
               </div>
               <div>
-                <h1 className="text-2xl font-black text-blue-600 tracking-wider font-serif">AYUSH</h1>
-                <p className="text-sm text-gray-400 font-medium">Packers & Movers</p>
+                <h1 className="text-2xl font-black text-blue-600 tracking-wider font-serif">AH HEALTH CARE</h1>
+                <p className="text-sm text-gray-400 font-medium">Sleep Diagnostics</p>
               </div>
             </div>
             <p className="text-gray-300 mb-6 leading-relaxed">
-              Ayush Packers and Movers provides professional packing, moving, and relocation services 
-              in Pune and across India. We specialize in household shifting, office relocation, 
-              and safe transportation services at affordable prices with customer satisfaction guarantee.
+              AH Health Care is a leading sleep clinic in Srinagar, Kashmir offering comprehensive 
+              sleep diagnostics, CPAP/BiPAP services, home-based sleep studies, and 24-hour Holter 
+              monitoring with expert care and modern equipment for better sleep health.
             </p>
             <div className="flex space-x-4">
               <a
-                href="tel:+919607704225"
+                href="tel:09103012340"
                 className="bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors"
               >
                 📞 Call Now
               </a>
               <a
-                href="https://wa.me/919607704225"
+                href="https://wa.me/919103012340"
                 className="bg-green-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-green-700 transition-colors"
               >
                 💬 WhatsApp
@@ -70,22 +70,22 @@ const Footer = () => {
             <h3 className="text-xl font-bold mb-6">Our Services</h3>
             <ul className="space-y-3">
               <li>
-                <span className="text-gray-300">🏠 Household Shifting</span>
+                <span className="text-gray-300">🛏️ Home Sleep Study</span>
               </li>
               <li>
-                <span className="text-gray-300">🏢 Office Relocation</span>
+                <span className="text-gray-300">😴 CPAP/BiPAP Services</span>
               </li>
               <li>
-                <span className="text-gray-300">📦 Packing Services</span>
+                <span className="text-gray-300">❤️ Holter Monitoring</span>
               </li>
               <li>
-                <span className="text-gray-300">🚛 Loading & Unloading</span>
+                <span className="text-gray-300">🔬 Sleep Diagnostics</span>
               </li>
               <li>
-                <span className="text-gray-300">🏘️ Local Shifting</span>
+                <span className="text-gray-300">🩺 Sleep Consultation</span>
               </li>
               <li>
-                <span className="text-gray-300">🚚 Transportation</span>
+                <span className="text-gray-300">🏥 Medical Equipment</span>
               </li>
             </ul>
           </div>
@@ -100,7 +100,7 @@ const Footer = () => {
               </div>
               <div>
                 <div className="font-semibold">Phone</div>
-                <div className="text-gray-400">+91 96077 04225</div>
+                <div className="text-gray-400">091030 12340</div>
               </div>
             </div>
             <div className="flex items-center space-x-3">
@@ -109,7 +109,7 @@ const Footer = () => {
               </div>
               <div>
                 <div className="font-semibold">Email</div>
-                <div className="text-gray-400">ayushagale252@gmail.com</div>
+                <div className="text-gray-400">abrarhamid791@gmail.com</div>
               </div>
             </div>
             <div className="flex items-center space-x-3">
@@ -118,7 +118,7 @@ const Footer = () => {
               </div>
               <div>
                 <div className="font-semibold">Location</div>
-                <div className="text-gray-400">Kasarsai, Maharashtra</div>
+                <div className="text-gray-400">Srinagar, J&K</div>
               </div>
             </div>
           </div>
@@ -130,13 +130,13 @@ const Footer = () => {
         <div className="container mx-auto px-4 py-6">
           <div className="flex flex-col md:flex-row justify-between items-center">
             <div className="text-gray-400 text-sm mb-4 md:mb-0">
-              © 2024 Ayush Packers and Movers. All rights reserved.
+              © 2024 AH Health Care. All rights reserved.
             </div>
             <div className="flex items-center space-x-6 text-sm text-gray-400">
-              <span>🛡️ Fully Insured</span>
-              <span>⭐ Trusted Service</span>
-              <span>📦 Professional Packing</span>
-              <span>🚛 Safe Transportation</span>
+              <span>🏥 Expert Care</span>
+              <span>⭐ 5.0★ Rating</span>
+              <span>🔬 Modern Equipment</span>
+              <span>🏠 Home Services</span>
             </div>
           </div>
         </div>

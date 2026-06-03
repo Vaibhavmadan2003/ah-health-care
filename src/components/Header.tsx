@@ -19,16 +19,16 @@ const Header = () => {
   return (
     <>
       {/* Top Bar */}
-      <div className="bg-blue-600 text-white py-2 text-sm">
+      <div className="bg-teal-600 text-white py-2 text-sm">
         <div className="container mx-auto px-4 flex justify-between items-center">
           <div className="flex items-center space-x-4">
-            <span>📞 +91 96077 04225</span>
-            <span className="hidden md:block">📧 ayushagale252@gmail.com</span>
+            <span>📞 091030 12340</span>
+            <span className="hidden md:block">📧 abrarhamid791@gmail.com</span>
           </div>
           <div className="flex items-center space-x-4">
-            <span className="hidden md:block">📍 Kasarsai, Maharashtra</span>
-            <button className="bg-white text-blue-600 px-3 py-1 rounded text-xs font-semibold hover:bg-gray-100 transition-colors">
-              GET QUOTE
+            <span className="hidden md:block">📍 Srinagar, J&K</span>
+            <button className="bg-white text-teal-600 px-3 py-1 rounded text-xs font-semibold hover:bg-gray-100 transition-colors">
+              BOOK APPOINTMENT
             </button>
           </div>
         </div>
@@ -42,42 +42,42 @@ const Header = () => {
           <div className="flex justify-between items-center">
             {/* Logo */}
             <Link href="/" className="flex items-center space-x-3">
-              <div className="w-12 h-12 bg-gradient-to-r from-blue-600 to-indigo-600 rounded-full flex items-center justify-center">
-                <span className="text-white font-bold text-xl">📦</span>
+              <div className="w-12 h-12 bg-gradient-to-r from-teal-600 to-cyan-600 rounded-full flex items-center justify-center">
+                <span className="text-white font-bold text-xl">🏥</span>
               </div>
               <div>
-                <h1 className="text-2xl font-black text-blue-600 tracking-wider font-serif">AYUSH</h1>
-                <p className="text-sm text-gray-600 font-medium">Packers & Movers</p>
+                <h1 className="text-2xl font-black text-teal-600 tracking-wider font-serif">AH</h1>
+                <p className="text-sm text-gray-600 font-medium">Health Care</p>
               </div>
             </Link>
 
             {/* Desktop Navigation */}
             <nav className="hidden lg:flex items-center space-x-8">
-              <Link href="/" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
+              <Link href="/" className="text-gray-700 hover:text-teal-600 font-medium transition-colors">
                 Home
               </Link>
-              <Link href="#about" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
+              <Link href="#about" className="text-gray-700 hover:text-teal-600 font-medium transition-colors">
                 About Us
               </Link>
-              <Link href="#services" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
+              <Link href="#services" className="text-gray-700 hover:text-teal-600 font-medium transition-colors">
                 Services
               </Link>
-              <Link href="#why-choose-us" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
+              <Link href="#why-choose-us" className="text-gray-700 hover:text-teal-600 font-medium transition-colors">
                 Why Choose Us
               </Link>
-              <Link href="#contact" className="text-gray-700 hover:text-blue-600 font-medium transition-colors">
+              <Link href="#contact" className="text-gray-700 hover:text-teal-600 font-medium transition-colors">
                 Contact
               </Link>
               
               <div className="flex items-center space-x-3">
                 <a
-                  href="tel:+919607704225"
-                  className="bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors"
+                  href="tel:09103012340"
+                  className="bg-teal-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-teal-700 transition-colors"
                 >
                   Call Now
                 </a>
                 <a
-                  href="https://wa.me/919607704225"
+                  href="https://wa.me/919103012340"
                   className="bg-green-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-green-700 transition-colors"
                 >
                   WhatsApp
@@ -104,30 +104,30 @@ const Header = () => {
           {isMobileMenuOpen && (
             <div className="lg:hidden mt-4 pb-4 animate-fadeInUp">
               <div className="flex flex-col space-y-3">
-                <Link href="/" className="text-gray-700 hover:text-blue-600 font-medium py-2">
+                <Link href="/" className="text-gray-700 hover:text-teal-600 font-medium py-2">
                   Home
                 </Link>
-                <Link href="#about" className="text-gray-700 hover:text-blue-600 font-medium py-2">
+                <Link href="#about" className="text-gray-700 hover:text-teal-600 font-medium py-2">
                   About Us
                 </Link>
-                <Link href="#services" className="text-gray-700 hover:text-blue-600 font-medium py-2">
+                <Link href="#services" className="text-gray-700 hover:text-teal-600 font-medium py-2">
                   Services
                 </Link>
-                <Link href="#why-choose-us" className="text-gray-700 hover:text-blue-600 font-medium py-2">
+                <Link href="#why-choose-us" className="text-gray-700 hover:text-teal-600 font-medium py-2">
                   Why Choose Us
                 </Link>
-                <Link href="#contact" className="text-gray-700 hover:text-blue-600 font-medium py-2">
+                <Link href="#contact" className="text-gray-700 hover:text-teal-600 font-medium py-2">
                   Contact
                 </Link>
                 <div className="flex flex-col space-y-2 pt-4">
                   <a
-                    href="tel:+919607704225"
-                    className="bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors text-center"
+                    href="tel:09103012340"
+                    className="bg-teal-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-teal-700 transition-colors text-center"
                   >
                     Call Now
                   </a>
                   <a
-                    href="https://wa.me/919607704225"
+                    href="https://wa.me/919103012340"
                     className="bg-green-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-green-700 transition-colors text-center"
                   >
                     WhatsApp

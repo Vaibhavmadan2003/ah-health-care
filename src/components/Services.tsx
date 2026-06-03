@@ -23,40 +23,40 @@ const Services = () => {
 
   const services = [
     {
-      icon: '🏠',
-      title: 'Household Shifting',
-      description: 'Complete home relocation services with careful packing and safe transportation of all household items.',
-      features: ['Furniture Moving', 'Appliance Shifting', 'Fragile Item Care', 'Unpacking Service']
+      icon: '🛏️',
+      title: 'Home-Based Sleep Study',
+      description: 'Comprehensive sleep studies conducted in the comfort of your home with advanced monitoring equipment.',
+      features: ['Professional Setup', 'Comfortable Environment', 'Detailed Analysis', 'Expert Consultation']
     },
     {
-      icon: '🏢',
-      title: 'Office Relocation',
-      description: 'Professional office moving services with minimal downtime and secure handling of office equipment.',
-      features: ['IT Equipment Moving', 'Furniture Relocation', 'Document Handling', 'Setup Service']
+      icon: '😴',
+      title: 'CPAP/BiPAP Services',
+      description: 'Complete CPAP and BiPAP therapy services including equipment setup, maintenance, and monitoring.',
+      features: ['Equipment Setup', 'Regular Monitoring', 'Maintenance Service', 'Treatment Adjustment']
     },
     {
-      icon: '📦',
-      title: 'Packing Services',
-      description: 'Expert packing solutions using quality materials to ensure maximum protection during transit.',
-      features: ['Quality Materials', 'Professional Packing', 'Labeling System', 'Custom Solutions']
+      icon: '❤️',
+      title: '24-Hour Holter Monitoring',
+      description: 'Continuous heart rhythm monitoring for 24 hours to detect irregular heartbeats and cardiac issues.',
+      features: ['Continuous Monitoring', 'Expert Analysis', 'Detailed Reports', 'Follow-up Care']
     },
     {
-      icon: '🚛',
-      title: 'Loading & Unloading',
-      description: 'Safe loading and unloading services with trained professionals and proper equipment.',
-      features: ['Trained Staff', 'Safety Equipment', 'Careful Handling', 'Quick Service']
+      icon: '🔬',
+      title: 'Sleep Diagnostics',
+      description: 'Advanced sleep disorder diagnosis using state-of-the-art equipment and expert medical analysis.',
+      features: ['Modern Equipment', 'Expert Diagnosis', 'Comprehensive Tests', 'Treatment Planning']
     },
     {
-      icon: '🏘️',
-      title: 'Local Shifting',
-      description: 'Local moving services within the city with same-day delivery and affordable rates.',
-      features: ['Same Day Service', 'Local Expertise', 'Affordable Rates', 'Quick Delivery']
+      icon: '🩺',
+      title: 'Sleep Consultation',
+      description: 'Expert consultation for sleep disorders with personalized treatment plans and ongoing support.',
+      features: ['Expert Consultation', 'Personalized Plans', 'Ongoing Support', 'Regular Follow-ups']
     },
     {
-      icon: '🚚',
-      title: 'Transportation',
-      description: 'Safe and reliable transportation services across India with GPS tracking and insurance.',
-      features: ['GPS Tracking', 'Insurance Coverage', 'All India Service', 'Timely Delivery']
+      icon: '🏥',
+      title: 'Medical Equipment',
+      description: 'High-quality medical equipment for sleep therapy and monitoring with technical support.',
+      features: ['Quality Equipment', 'Technical Support', 'Training Provided', 'Maintenance Service']
     }
   ];
 
@@ -69,11 +69,11 @@ const Services = () => {
             OUR SERVICES
           </span>
           <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
-            Moving <span className="text-blue-600">Solutions</span>
+            Healthcare <span className="text-blue-600">Services</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            We offer comprehensive packing and moving services to meet all your relocation needs 
-            with professional service and competitive rates.
+            We offer comprehensive sleep healthcare services with modern equipment and expert care 
+            to help you achieve better sleep and improved health.
           </p>
         </div>
 
@@ -109,10 +109,10 @@ const Services = () => {
               {/* CTA Button */}
               <div className="mt-6 text-center">
                 <a
-                  href="tel:+919607704225"
+                  href="tel:09103012340"
                   className="inline-block bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors"
                 >
-                  Get Quote
+                  Book Appointment
                 </a>
               </div>
             </div>
@@ -122,19 +122,19 @@ const Services = () => {
         {/* Bottom CTA */}
         <div className="text-center mt-16">
           <div className="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl p-8 text-white">
-            <h3 className="text-2xl font-bold mb-4">Need Custom Moving Solution?</h3>
+            <h3 className="text-2xl font-bold mb-4">Need Personalized Healthcare?</h3>
             <p className="text-blue-100 mb-6">
-              Contact us for customized packing and moving services tailored to your specific requirements.
+              Contact us for personalized sleep healthcare services and expert consultation tailored to your needs.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="tel:+919607704225"
+                href="tel:09103012340"
                 className="bg-white text-blue-600 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition-colors"
               >
-                📞 Call: +91 96077 04225
+                📞 Call: 091030 12340
               </a>
               <a
-                href="https://wa.me/919607704225"
+                href="https://wa.me/919103012340"
                 className="bg-green-600 text-white px-8 py-3 rounded-full font-bold hover:bg-green-700 transition-colors"
               >
                 💬 WhatsApp Us

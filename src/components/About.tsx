@@ -32,34 +32,34 @@ const About = () => {
                 ABOUT US
               </span>
               <h2 className="text-4xl md:text-5xl font-bold text-gray-800 mb-6">
-                Your Trusted <span className="text-blue-600">Moving</span> Partner
+                Your Trusted <span className="text-blue-600">Healthcare</span> Partner
               </h2>
               <p className="text-lg text-gray-600 mb-6 leading-relaxed">
-                Ayush Packers and Movers provides professional packing, moving, and relocation 
-                services in Pune and across India. Based in Kasarsai, Maharashtra, we specialize 
-                in household shifting, office relocation, loading and unloading, local shifting, 
-                and safe transportation services.
+                AH Health Care is a leading sleep clinic in Srinagar, Kashmir providing 
+                comprehensive sleep diagnostics and healthcare services. Located in Kak Sarai, 
+                Shahi Hamdan Complex, we specialize in home-based sleep studies, CPAP/BiPAP services, 
+                24-hour Holter monitoring, and advanced sleep diagnostics.
               </p>
               <p className="text-lg text-gray-600 mb-8 leading-relaxed">
-                Our experienced team focuses on secure packing, timely delivery, and customer 
-                satisfaction. We provide reliable movers and packers services with proper handling 
-                and safe transportation of goods for residential and commercial customers.
+                Our experienced medical team focuses on expert care, modern equipment, and patient 
+                satisfaction. We provide reliable healthcare services with proper diagnosis, 
+                personalized treatment, and ongoing support for sleep disorders and cardiac health.
               </p>
             </div>
 
             {/* Stats */}
             <div className="grid grid-cols-2 md:grid-cols-3 gap-6">
               <div className="text-center">
-                <div className="text-3xl font-bold text-blue-600 mb-2">500+</div>
-                <div className="text-gray-600 font-medium">Happy Customers</div>
+                <div className="text-3xl font-bold text-blue-600 mb-2">5.0★</div>
+                <div className="text-gray-600 font-medium">Rating (33 Reviews)</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-2">100%</div>
-                <div className="text-gray-600 font-medium">Safe Delivery</div>
+                <div className="text-gray-600 font-medium">Expert Care</div>
               </div>
               <div className="text-center">
                 <div className="text-3xl font-bold text-blue-600 mb-2">24/7</div>
-                <div className="text-gray-600 font-medium">Support</div>
+                <div className="text-gray-600 font-medium">Healthcare</div>
               </div>
             </div>
           </div>
@@ -71,24 +71,24 @@ const About = () => {
               <div className="bg-gradient-to-br from-blue-100 to-indigo-200 rounded-3xl p-8">
                 <div className="grid grid-cols-2 gap-4">
                   <div className="bg-white rounded-xl p-6 text-center shadow-lg">
-                    <div className="text-4xl mb-3">🏠</div>
-                    <h4 className="font-bold text-gray-800 mb-2">Home Shifting</h4>
-                    <p className="text-sm text-gray-600">Safe household relocation</p>
+                    <div className="text-4xl mb-3">🛏️</div>
+                    <h4 className="font-bold text-gray-800 mb-2">Sleep Study</h4>
+                    <p className="text-sm text-gray-600">Home-based diagnostics</p>
                   </div>
                   <div className="bg-white rounded-xl p-6 text-center shadow-lg">
-                    <div className="text-4xl mb-3">🏢</div>
-                    <h4 className="font-bold text-gray-800 mb-2">Office Moving</h4>
-                    <p className="text-sm text-gray-600">Professional office relocation</p>
+                    <div className="text-4xl mb-3">😴</div>
+                    <h4 className="font-bold text-gray-800 mb-2">CPAP/BiPAP</h4>
+                    <p className="text-sm text-gray-600">Therapy services</p>
                   </div>
                   <div className="bg-white rounded-xl p-6 text-center shadow-lg">
-                    <div className="text-4xl mb-3">📦</div>
-                    <h4 className="font-bold text-gray-800 mb-2">Packing Service</h4>
-                    <p className="text-sm text-gray-600">Secure packing solutions</p>
+                    <div className="text-4xl mb-3">❤️</div>
+                    <h4 className="font-bold text-gray-800 mb-2">Holter Monitor</h4>
+                    <p className="text-sm text-gray-600">24-hour heart monitoring</p>
                   </div>
                   <div className="bg-white rounded-xl p-6 text-center shadow-lg">
-                    <div className="text-4xl mb-3">🚛</div>
-                    <h4 className="font-bold text-gray-800 mb-2">Transportation</h4>
-                    <p className="text-sm text-gray-600">Safe goods transport</p>
+                    <div className="text-4xl mb-3">🩺</div>
+                    <h4 className="font-bold text-gray-800 mb-2">Consultation</h4>
+                    <p className="text-sm text-gray-600">Expert medical advice</p>
                   </div>
                 </div>
               </div>
@@ -96,8 +96,8 @@ const About = () => {
               {/* Floating Badge */}
               <div className="absolute -top-4 -right-4 bg-blue-600 text-white rounded-full p-4 shadow-lg">
                 <div className="text-center">
-                  <div className="text-xl font-bold">⭐</div>
-                  <div className="text-xs">Trusted</div>
+                  <div className="text-xl font-bold">🏥</div>
+                  <div className="text-xs">Healthcare</div>
                 </div>
               </div>
             </div>

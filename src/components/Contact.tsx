@@ -39,7 +39,7 @@ const Contact = () => {
     e.preventDefault();
     
     // Create WhatsApp message
-    const message = `Hi! I'm interested in your packing and moving services.
+    const message = `Hi! I would like to book an appointment at AH Health Care.
     
 Name: ${formData.name}
 Phone: ${formData.phone}
@@ -47,7 +47,7 @@ Email: ${formData.email}
 Service: ${formData.service}
 Message: ${formData.message}`;
     
-    const whatsappUrl = `https://wa.me/919607704225?text=${encodeURIComponent(message)}`;
+    const whatsappUrl = `https://wa.me/919103012340?text=${encodeURIComponent(message)}`;
     window.open(whatsappUrl, '_blank');
   };
 
@@ -63,8 +63,8 @@ Message: ${formData.message}`;
             Get in <span className="text-blue-600">Touch</span>
           </h2>
           <p className="text-lg text-gray-600 max-w-3xl mx-auto">
-            Ready to move? Contact us today for a free quote and let us handle 
-            your packing and moving needs professionally.
+            Ready for better sleep health? Contact us today for expert consultation 
+            and personalized healthcare services.
           </p>
         </div>
 
@@ -72,7 +72,7 @@ Message: ${formData.message}`;
           {/* Contact Form */}
           <div className={`transition-all duration-1000 ${isVisible ? 'opacity-100 translate-x-0' : 'opacity-0 -translate-x-10'}`}>
             <div className="bg-white rounded-2xl p-8 shadow-lg">
-              <h3 className="text-2xl font-bold text-gray-800 mb-6">Send us a Message</h3>
+              <h3 className="text-2xl font-bold text-gray-800 mb-6">Book an Appointment</h3>
               
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div className="grid md:grid-cols-2 gap-4">
@@ -124,12 +124,12 @@ Message: ${formData.message}`;
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
                   >
                     <option value="">Select a service</option>
-                    <option value="Household Shifting">Household Shifting</option>
-                    <option value="Office Relocation">Office Relocation</option>
-                    <option value="Packing Services">Packing Services</option>
-                    <option value="Loading & Unloading">Loading & Unloading</option>
-                    <option value="Local Shifting">Local Shifting</option>
-                    <option value="Transportation">Transportation</option>
+                    <option value="Home-Based Sleep Study">Home-Based Sleep Study</option>
+                    <option value="CPAP/BiPAP Services">CPAP/BiPAP Services</option>
+                    <option value="24-Hour Holter Monitoring">24-Hour Holter Monitoring</option>
+                    <option value="Sleep Diagnostics">Sleep Diagnostics</option>
+                    <option value="Sleep Consultation">Sleep Consultation</option>
+                    <option value="Medical Equipment">Medical Equipment</option>
                   </select>
                 </div>
 
@@ -141,7 +141,7 @@ Message: ${formData.message}`;
                     onChange={handleInputChange}
                     rows={4}
                     className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent"
-                    placeholder="Tell us about your moving requirements..."
+                    placeholder="Tell us about your healthcare needs..."
                   ></textarea>
                 </div>
 
@@ -166,8 +166,8 @@ Message: ${formData.message}`;
                   </div>
                   <div>
                     <h4 className="font-bold text-gray-800">Phone Number</h4>
-                    <p className="text-gray-600">+91 96077 04225</p>
-                    <a href="tel:+919607704225" className="text-blue-600 hover:underline">Call Now</a>
+                    <p className="text-gray-600">091030 12340</p>
+                    <a href="tel:09103012340" className="text-blue-600 hover:underline">Call Now</a>
                   </div>
                 </div>
               </div>
@@ -179,8 +179,8 @@ Message: ${formData.message}`;
                   </div>
                   <div>
                     <h4 className="font-bold text-gray-800">WhatsApp</h4>
-                    <p className="text-gray-600">+91 96077 04225</p>
-                    <a href="https://wa.me/919607704225" className="text-green-600 hover:underline">Chat Now</a>
+                    <p className="text-gray-600">091030 12340</p>
+                    <a href="https://wa.me/919103012340" className="text-green-600 hover:underline">Chat Now</a>
                   </div>
                 </div>
               </div>
@@ -192,8 +192,8 @@ Message: ${formData.message}`;
                   </div>
                   <div>
                     <h4 className="font-bold text-gray-800">Email Address</h4>
-                    <p className="text-gray-600">ayushagale252@gmail.com</p>
-                    <a href="mailto:ayushagale252@gmail.com" className="text-purple-600 hover:underline">Send Email</a>
+                    <p className="text-gray-600">abrarhamid791@gmail.com</p>
+                    <a href="mailto:abrarhamid791@gmail.com" className="text-purple-600 hover:underline">Send Email</a>
                   </div>
                 </div>
               </div>
@@ -205,33 +205,33 @@ Message: ${formData.message}`;
                   </div>
                   <div>
                     <h4 className="font-bold text-gray-800">Address</h4>
-                    <p className="text-gray-600">Dr. Babasaheb Ambedkar Chowk</p>
-                    <p className="text-gray-600">Kasarsai, Dist. Mulshi</p>
-                    <p className="text-gray-600">Maharashtra 410506</p>
+                    <p className="text-gray-600">Kak Sarai</p>
+                    <p className="text-gray-600">Shahi Hamdan Complex</p>
+                    <p className="text-gray-600">Srinagar, J&K</p>
                   </div>
                 </div>
               </div>
 
               {/* Service Areas */}
               <div className="bg-gradient-to-r from-blue-600 to-indigo-600 rounded-2xl p-6 text-white">
-                <h4 className="font-bold text-xl mb-4">Service Areas</h4>
+                <h4 className="font-bold text-xl mb-4">Our Rating & Services</h4>
                 <div className="space-y-2">
                   <div className="flex justify-between">
-                    <span>Pune & Surrounding:</span>
-                    <span>Local Service</span>
+                    <span>Customer Rating:</span>
+                    <span>⭐ 5.0/5 (33 Reviews)</span>
                   </div>
                   <div className="flex justify-between">
-                    <span>Maharashtra:</span>
-                    <span>State Wide</span>
+                    <span>Specialization:</span>
+                    <span>Sleep Healthcare</span>
                   </div>
                   <div className="flex justify-between">
-                    <span>All India:</span>
-                    <span>Long Distance</span>
+                    <span>Service Area:</span>
+                    <span>Srinagar & Kashmir</span>
                   </div>
                 </div>
                 <div className="mt-4 p-3 bg-white/20 rounded-lg">
                   <p className="text-sm">
-                    🏠 Specializing in residential and commercial moving services across India
+                    🏥 Expert sleep diagnostics and healthcare services with modern equipment
                   </p>
                 </div>
               </div>
