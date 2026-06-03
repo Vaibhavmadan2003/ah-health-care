@@ -22,7 +22,7 @@ const Header = () => {
       <div className="bg-teal-600 text-white py-2 text-sm">
         <div className="container mx-auto px-4 flex justify-between items-center">
           <div className="flex items-center space-x-4">
-            <span>📞 091030 12340</span>
+            <span>📞 +91 91030 12340</span>
             <span className="hidden md:block">📧 abrarhamid791@gmail.com</span>
           </div>
           <div className="flex items-center space-x-4">
@@ -71,7 +71,7 @@ const Header = () => {
               
               <div className="flex items-center space-x-3">
                 <a
-                  href="tel:09103012340"
+                  href="tel:+919103012340"
                   className="bg-teal-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-teal-700 transition-colors"
                 >
                   Call Now
@@ -121,7 +121,7 @@ const Header = () => {
                 </Link>
                 <div className="flex flex-col space-y-2 pt-4">
                   <a
-                    href="tel:09103012340"
+                    href="tel:+919103012340"
                     className="bg-teal-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-teal-700 transition-colors text-center"
                   >
                     Call Now

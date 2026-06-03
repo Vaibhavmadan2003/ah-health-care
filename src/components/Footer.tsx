@@ -25,7 +25,7 @@ const Footer = () => {
             </p>
             <div className="flex space-x-4">
               <a
-                href="tel:09103012340"
+                href="tel:+919103012340"
                 className="bg-teal-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-teal-700 transition-colors"
               >
                 📞 Call Now
@@ -101,7 +101,7 @@ const Footer = () => {
               </div>
               <div>
                 <div className="font-semibold">Phone</div>
-                <div className="text-gray-400">091030 12340</div>
+                <div className="text-gray-400">+91 91030 12340</div>
               </div>
             </div>
             <div className="flex items-center space-x-3">

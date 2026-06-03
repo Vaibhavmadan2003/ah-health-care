@@ -109,7 +109,7 @@ const Services = () => {
               {/* CTA Button */}
               <div className="mt-6 text-center">
                 <a
-                  href="tel:09103012340"
+                  href="tel:+919103012340"
                   className="inline-block bg-blue-600 text-white px-6 py-2 rounded-full font-semibold hover:bg-blue-700 transition-colors"
                 >
                   Book Appointment
@@ -131,7 +131,7 @@ const Services = () => {
                 href="tel:09103012340"
                 className="bg-white text-blue-600 px-8 py-3 rounded-full font-bold hover:bg-gray-100 transition-colors"
               >
-                📞 Call: 091030 12340
+                📞 Call: +91 91030 12340
               </a>
               <a
                 href="https://wa.me/919103012340"

@@ -166,8 +166,8 @@ Message: ${formData.message}`;
                   </div>
                   <div>
                     <h4 className="font-bold text-gray-800">Phone Number</h4>
-                    <p className="text-gray-600">091030 12340</p>
-                    <a href="tel:09103012340" className="text-teal-600 hover:underline">Call Now</a>
+                    <p className="text-gray-600">+91 91030 12340</p>
+                    <a href="tel:+919103012340" className="text-teal-600 hover:underline">Call Now</a>
                   </div>
                 </div>
               </div>
@@ -179,7 +179,7 @@ Message: ${formData.message}`;
                   </div>
                   <div>
                     <h4 className="font-bold text-gray-800">WhatsApp</h4>
-                    <p className="text-gray-600">091030 12340</p>
+                    <p className="text-gray-600">+91 91030 12340</p>
                     <a href="https://wa.me/919103012340" className="text-green-600 hover:underline">Chat Now</a>
                   </div>
                 </div>
